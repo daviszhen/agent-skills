@@ -6,11 +6,28 @@ Every package below is redistributed under its upstream license. Source reposito
 
 | Package | License | Upstream |
 |---|---|---|
+| `adkid-zephyr-anti-defensive-writing-skill-anti-defensive-writing` | MIT | https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/tree/main/skills/anti-defensive-writing |
+| `ayghri-i-have-adhd-i-have-adhd` | MIT | https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd |
 | `cocoon-ai-architecture-diagram-generator-architecture-diagram` | MIT | https://github.com/Cocoon-AI/architecture-diagram-generator/tree/main/architecture-diagram |
+| `coreyhaines31-marketingskills-ai-seo` | MIT | https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo |
+| `coreyhaines31-marketingskills-cold-email` | MIT | https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email |
+| `coreyhaines31-marketingskills-competitor-profiling` | MIT | https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitor-profiling |
+| `coreyhaines31-marketingskills-content-strategy` | MIT | https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy |
+| `coreyhaines31-marketingskills-copy-editing` | MIT | https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing |
+| `coreyhaines31-marketingskills-copywriting` | MIT | https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting |
+| `coreyhaines31-marketingskills-customer-research` | MIT | https://github.com/coreyhaines31/marketingskills/tree/main/skills/customer-research |
+| `coreyhaines31-marketingskills-emails` | MIT | https://github.com/coreyhaines31/marketingskills/tree/main/skills/emails |
+| `coreyhaines31-marketingskills-launch` | MIT | https://github.com/coreyhaines31/marketingskills/tree/main/skills/launch |
 | `criteria-audit` | MIT | https://digitalitem.online/zh/skills/criteria-audit/ |
 | `disk-space-audit` | CC0 | https://digitalitem.online/zh/skills/disk-space-audit/ |
 | `frontend-slides` | MIT | https://github.com/zarazhangrui/frontend-slides/tree/main/. |
 | `gpt-researcher` | Apache-2.0 | https://github.com/assafelovic/gpt-researcher/tree/main/skills/gpt-researcher |
+| `kaankiziltug-logo-design-skill-logo-design` | MIT | https://github.com/kaankiziltug/logo-design-skill/tree/main/skills/logo-design |
+| `leonxlnx-taste-skill-design-taste-frontend` | MIT | https://github.com/leonxlnx/taste-skill/tree/main/skills/taste-skill |
+| `manavarya09-design-extract-extract-design` | MIT | https://github.com/Manavarya09/design-extract/tree/main/skills/extract-design |
+| `mattpocock-skills-writing-beats` | MIT | https://github.com/mattpocock/skills/tree/main/skills/in-progress/writing-beats |
+| `mattpocock-skills-writing-shape` | MIT | https://github.com/mattpocock/skills/tree/main/skills/in-progress/writing-shape |
+| `miqdadbadjuber-anti-slop-antislop-human` | MIT | https://github.com/miqdadbadjuber/anti-slop/tree/main/skills/antislop-human |
 | `nextlevelbuilder-ui-ux-pro-max-skill-banner-design` | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/banner-design |
 | `nextlevelbuilder-ui-ux-pro-max-skill-brand` | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/brand |
 | `nextlevelbuilder-ui-ux-pro-max-skill-design` | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/design |
@@ -18,6 +35,8 @@ Every package below is redistributed under its upstream license. Source reposito
 | `nextlevelbuilder-ui-ux-pro-max-skill-slides` | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/slides |
 | `nextlevelbuilder-ui-ux-pro-max-skill-ui-styling` | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/ui-styling |
 | `nextlevelbuilder-ui-ux-pro-max-skill-ui-ux-pro-max` | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/ui-ux-pro-max |
+| `nowork-studio-notfair-plugin-programmatic-seo` | MIT | https://github.com/nowork-studio/notfair-plugin/tree/main/skills/programmatic-seo |
+| `nowork-studio-notfair-plugin-seo-analysis` | MIT | https://github.com/nowork-studio/notfair-plugin/tree/main/skills/seo-analysis |
 | `phuryn-pm-skills-pm-ai-shipping-intended-vs-implemented` | MIT | https://github.com/phuryn/pm-skills/tree/main/pm-ai-shipping/skills/intended-vs-implemented |
 | `phuryn-pm-skills-pm-data-analytics-cohort-analysis` | MIT | https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/cohort-analysis |
 | `phuryn-pm-skills-pm-execution-brainstorm-okrs` | MIT | https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/brainstorm-okrs |
@@ -82,6 +101,12 @@ Every package below is redistributed under its upstream license. Source reposito
 | `phuryn-pm-skills-pm-toolkit-grammar-check` | MIT | https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/grammar-check |
 | `phuryn-pm-skills-pm-toolkit-privacy-policy` | MIT | https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/privacy-policy |
 | `planning-with-files` | MIT | https://github.com/OthmanAdi/planning-with-files/tree/main/.agents/skills/planning-with-files |
+| `sergebulaev-linkedin-skills-linkedin-comment-drafter` | MIT | https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-comment-drafter |
+| `sergebulaev-linkedin-skills-linkedin-humanizer` | MIT | https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-humanizer |
+| `sergebulaev-linkedin-skills-linkedin-profile-optimizer` | MIT | https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-profile-optimizer |
 | `stop-slop` | MIT | https://github.com/hardikpandya/stop-slop/tree/main/. |
+| `vercel-labs-skills-find-skills` | MIT | https://github.com/vercel-labs/skills/tree/main/skills/find-skills |
+| `zenstory-ai-oh-story-claudecode-story-deslop` | MIT | https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-deslop |
+| `zenstory-ai-oh-story-claudecode-story-long-write` | MIT | https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-long-write |
 
 If you are an upstream author and want a package removed, open an issue and it will be removed promptly.

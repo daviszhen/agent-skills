@@ -2,9 +2,9 @@
 
 面向**普通用户**的 agent skill 精选集：写文档、做演示、排计划、跑小生意的人能用上的，而不只是工程师。
 
-**77 个包**，全部有明确许可（MIT / Apache-2.0 / CC0），每个是一个 `SKILL.md` 加参考资料。
+**102 个包**，全部有明确许可（MIT / Apache-2.0 / CC0），每个是一个 `SKILL.md` 加参考资料。
 
-→ 站点（113 个条目、搜索、下载）：https://digitalitem.online/zh/skills/
+→ 站点（142 个条目、搜索、下载）：https://digitalitem.online/zh/skills/
 → English: [README.md](README.md)
 
 ## 目录结构
