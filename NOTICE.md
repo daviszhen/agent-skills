@@ -7,6 +7,10 @@ Every package below is redistributed under its upstream license. Source reposito
 | Package | License | Upstream |
 |---|---|---|
 | `adkid-zephyr-anti-defensive-writing-skill-anti-defensive-writing` | MIT | https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/tree/main/skills/anti-defensive-writing |
+| `appautomaton-document-skills-docx` | MIT | https://github.com/appautomaton/document-SKILLs/tree/main/docx |
+| `appautomaton-document-skills-pdf` | MIT | https://github.com/appautomaton/document-SKILLs/tree/main/pdf |
+| `appautomaton-document-skills-pptx` | MIT | https://github.com/appautomaton/document-SKILLs/tree/main/pptx |
+| `appautomaton-document-skills-xlsx` | MIT | https://github.com/appautomaton/document-SKILLs/tree/main/xlsx |
 | `ayghri-i-have-adhd-i-have-adhd` | MIT | https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd |
 | `cocoon-ai-architecture-diagram-generator-architecture-diagram` | MIT | https://github.com/Cocoon-AI/architecture-diagram-generator/tree/main/architecture-diagram |
 | `coreyhaines31-marketingskills-ai-seo` | MIT | https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo |
@@ -21,6 +25,14 @@ Every package below is redistributed under its upstream license. Source reposito
 | `criteria-audit` | MIT | https://digitalitem.online/zh/skills/criteria-audit/ |
 | `disk-space-audit` | CC0 | https://digitalitem.online/zh/skills/disk-space-audit/ |
 | `frontend-slides` | MIT | https://github.com/zarazhangrui/frontend-slides/tree/main/. |
+| `google-labs-code-stitch-skills-code-to-design` | Apache-2.0 | https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/code-to-design |
+| `google-labs-code-stitch-skills-design-md` | Apache-2.0 | https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/design-md |
+| `google-labs-code-stitch-skills-enhance-prompt` | Apache-2.0 | https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/enhance-prompt |
+| `google-labs-code-stitch-skills-extract-design-md` | Apache-2.0 | https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/extract-design-md |
+| `google-labs-code-stitch-skills-generate-design` | Apache-2.0 | https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/generate-design |
+| `google-labs-code-stitch-skills-manage-design-system` | Apache-2.0 | https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/manage-design-system |
+| `google-labs-code-stitch-skills-site-md` | Apache-2.0 | https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/site-md |
+| `google-labs-code-stitch-skills-taste-design` | Apache-2.0 | https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/taste-design |
 | `gpt-researcher` | Apache-2.0 | https://github.com/assafelovic/gpt-researcher/tree/main/skills/gpt-researcher |
 | `kaankiziltug-logo-design-skill-logo-design` | MIT | https://github.com/kaankiziltug/logo-design-skill/tree/main/skills/logo-design |
 | `leonxlnx-taste-skill-design-taste-frontend` | MIT | https://github.com/leonxlnx/taste-skill/tree/main/skills/taste-skill |
@@ -37,6 +49,7 @@ Every package below is redistributed under its upstream license. Source reposito
 | `nextlevelbuilder-ui-ux-pro-max-skill-ui-ux-pro-max` | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/ui-ux-pro-max |
 | `nowork-studio-notfair-plugin-programmatic-seo` | MIT | https://github.com/nowork-studio/notfair-plugin/tree/main/skills/programmatic-seo |
 | `nowork-studio-notfair-plugin-seo-analysis` | MIT | https://github.com/nowork-studio/notfair-plugin/tree/main/skills/seo-analysis |
+| `oil-oil-oil-ui-oil-ui` | MIT | https://github.com/oil-oil/oil-ui/tree/main/. |
 | `phuryn-pm-skills-pm-ai-shipping-intended-vs-implemented` | MIT | https://github.com/phuryn/pm-skills/tree/main/pm-ai-shipping/skills/intended-vs-implemented |
 | `phuryn-pm-skills-pm-data-analytics-cohort-analysis` | MIT | https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/cohort-analysis |
 | `phuryn-pm-skills-pm-execution-brainstorm-okrs` | MIT | https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/brainstorm-okrs |
@@ -104,6 +117,10 @@ Every package below is redistributed under its upstream license. Source reposito
 | `sergebulaev-linkedin-skills-linkedin-comment-drafter` | MIT | https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-comment-drafter |
 | `sergebulaev-linkedin-skills-linkedin-humanizer` | MIT | https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-humanizer |
 | `sergebulaev-linkedin-skills-linkedin-profile-optimizer` | MIT | https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-profile-optimizer |
+| `skyworkai-skywork-skills-skywork-design` | MIT | https://github.com/SkyworkAI/Skywork-Skills/tree/main/skywork-design |
+| `skyworkai-skywork-skills-skywork-doc` | MIT | https://github.com/SkyworkAI/Skywork-Skills/tree/main/skywork-doc |
+| `skyworkai-skywork-skills-skywork-excel` | MIT | https://github.com/SkyworkAI/Skywork-Skills/tree/main/skywork-excel |
+| `skyworkai-skywork-skills-skywork-ppt` | MIT | https://github.com/SkyworkAI/Skywork-Skills/tree/main/skywork-ppt |
 | `stop-slop` | MIT | https://github.com/hardikpandya/stop-slop/tree/main/. |
 | `vercel-labs-skills-find-skills` | MIT | https://github.com/vercel-labs/skills/tree/main/skills/find-skills |
 | `zenstory-ai-oh-story-claudecode-story-deslop` | MIT | https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-deslop |
